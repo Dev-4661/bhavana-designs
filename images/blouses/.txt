@@ -1,0 +1,17 @@
+BLOUSE IMAGES - SAVE YOUR IMAGES WITH THESE EXACT NAMES:
+=========================================================
+
+Please save your blouse images in this folder with the following names:
+
+1. red-bridal-blouse.jpg          - Red bridal blouse with golden embroidery
+2. backless-gold-blouse.jpg       - Backless gold sequined blouse  
+3. green-velvet-blouse.jpg        - Green velvet blouse with golden sleeve embroidery
+4. cream-net-blouse.jpg           - Cream/beige net blouse with pearl work
+
+IMPORTANT:
+- Save images as JPG format
+- Use exact filenames as listed above
+- Recommended image size: 800x800 pixels or larger
+- After saving images, the website will automatically display them
+
+The website code has been updated to use these local images.

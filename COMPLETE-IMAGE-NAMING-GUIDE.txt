@@ -1,0 +1,147 @@
+# BHAVANA DESIGNS - COMPLETE IMAGE NAMING GUIDE
+===============================================
+
+Save all images in: c:\Users\DIVYESH\OneDrive\Desktop\Bhavana Designs\images\gowns
+
+## DESIGNER BLOUSES (Already Done ✓)
+Save in: images/blouses/
+1. red-bridal-blouse.jpg
+2. backless-gold-blouse.jpg
+3. green-velvet-blouse.jpg
+4. cream-net-blouse.jpg
+
+## INDO-WESTERN COLLECTION
+Save in: images/gowns/
+
+### Indo-Western - Wedding Occasion
+1. maroon-indo-western-wedding.jpg       (Occasion: wedding, Fabric: silk, Color: maroon)
+2. pink-indo-western-engagement.jpg      (Occasion: wedding, Fabric: georgette, Color: pink)
+3. gold-indo-western-reception.jpg       (Occasion: wedding, Fabric: silk, Color: gold)
+
+### Indo-Western - Party Occasion
+4. navy-indo-western-party.jpg           (Occasion: party, Fabric: velvet, Color: blue)
+5. emerald-indo-western-cocktail.jpg     (Occasion: party, Fabric: georgette, Color: green)
+6. wine-indo-western-evening.jpg         (Occasion: party, Fabric: silk, Color: maroon)
+
+### Indo-Western - Festive Occasion
+7. yellow-indo-western-festive.jpg       (Occasion: festive, Fabric: georgette, Color: yellow)
+8. orange-indo-western-diwali.jpg        (Occasion: festive, Fabric: silk, Color: orange)
+9. teal-indo-western-festive.jpg         (Occasion: festive, Fabric: net, Color: blue)
+
+### Indo-Western - Casual Occasion
+10. pastel-pink-indo-western-casual.jpg  (Occasion: casual, Fabric: cotton, Color: pink)
+11. mint-green-indo-western-casual.jpg   (Occasion: casual, Fabric: georgette, Color: green)
+12. peach-indo-western-casual.jpg        (Occasion: casual, Fabric: cotton, Color: cream)
+
+## WEDDING GOWNS & BRIDAL WEAR
+Save in: images/gowns/
+
+### Wedding - White/Cream Gowns
+1. white-wedding-gown-classic.jpg        (Occasion: wedding, Fabric: silk, Color: cream)
+2. ivory-lace-wedding-gown.jpg           (Occasion: wedding, Fabric: net, Color: cream)
+3. cream-pearl-bridal-gown.jpg           (Occasion: wedding, Fabric: silk, Color: cream)
+
+### Wedding - Colored Bridal Gowns
+4. red-sequin-gown.jpg                   (Already added ✓) (Occasion: wedding, Fabric: georgette, Color: red)
+5. maroon-velvet-bridal-gown.jpg         (Occasion: wedding, Fabric: velvet, Color: maroon)
+6. pink-bridal-gown.jpg                  (Occasion: wedding, Fabric: silk, Color: pink)
+7. gold-bridal-gown.jpg                  (Occasion: wedding, Fabric: brocade, Color: gold)
+
+### Wedding - Pre-Wedding Outfits
+8. pastel-engagement-gown.jpg            (Occasion: wedding, Fabric: georgette, Color: pink)
+9. blue-reception-gown.jpg               (Occasion: wedding, Fabric: silk, Color: blue)
+10. green-mehendi-outfit.jpg             (Occasion: wedding, Fabric: georgette, Color: green)
+
+## PARTY WEAR & OCCASION DRESSES
+Save in: images/gowns/
+
+### Party Wear - Georgette Fabric
+1. red-sequin-gown.jpg                   (Already added ✓) (Occasion: party, Fabric: georgette, Color: red)
+2. black-sequin-party-gown.jpg           (Occasion: party, Fabric: georgette, Color: gold)
+3. champagne-party-gown.jpg              (Occasion: party, Fabric: georgette, Color: gold)
+
+### Party Wear - Silk/Brocade Fabric
+4. royal-blue-party-gown.jpg             (Already added ✓) (Occasion: party, Fabric: brocade, Color: blue)
+5. purple-silk-cocktail-gown.jpg         (Occasion: party, Fabric: silk, Color: maroon)
+6. emerald-brocade-party-gown.jpg        (Occasion: party, Fabric: brocade, Color: green)
+
+### Party Wear - Net/Georgette Light
+7. blush-pink-cocktail-dress.jpg         (Occasion: party, Fabric: net, Color: pink)
+8. mint-green-evening-gown.jpg           (Occasion: party, Fabric: georgette, Color: green)
+9. silver-net-party-gown.jpg             (Occasion: party, Fabric: net, Color: cream)
+
+### Party Wear - Velvet
+10. burgundy-velvet-party-gown.jpg       (Occasion: party, Fabric: velvet, Color: maroon)
+11. navy-velvet-evening-gown.jpg         (Occasion: party, Fabric: velvet, Color: blue)
+
+## FESTIVE COLLECTION
+Save in: images/gowns/
+
+### Festive - Traditional Colors
+1. red-festive-lehenga-gown.jpg          (Occasion: festive, Fabric: silk, Color: red)
+2. orange-festive-anarkali.jpg           (Occasion: festive, Fabric: georgette, Color: orange)
+3. yellow-festive-gown.jpg               (Occasion: festive, Fabric: silk, Color: yellow)
+4. green-festive-outfit.jpg              (Occasion: festive, Fabric: georgette, Color: green)
+
+### Festive - Rich Fabrics
+5. maroon-velvet-festive.jpg             (Occasion: festive, Fabric: velvet, Color: maroon)
+6. blue-brocade-festive.jpg              (Occasion: festive, Fabric: brocade, Color: blue)
+7. pink-silk-festive.jpg                 (Occasion: festive, Fabric: silk, Color: pink)
+
+## CASUAL COLLECTION
+Save in: images/gowns/
+
+1. pastel-casual-gown.jpg                (Occasion: casual, Fabric: georgette, Color: pink)
+2. white-casual-outfit.jpg               (Occasion: casual, Fabric: cotton, Color: cream)
+3. mint-casual-dress.jpg                 (Occasion: casual, Fabric: georgette, Color: green)
+4. peach-casual-anarkali.jpg             (Occasion: casual, Fabric: cotton, Color: cream)
+5. lavender-casual-gown.jpg              (Occasion: casual, Fabric: georgette, Color: maroon)
+
+## FILTER MAPPING
+================
+
+OCCASIONS:
+- wedding    (Wedding, Engagement, Reception, Bridal events)
+- party      (Cocktail, Evening, Party, Sangeet)
+- festive    (Diwali, Festivals, Traditional celebrations)
+- casual     (Daily wear, Light occasions)
+
+FABRICS:
+- silk       (Premium, heavy, rich)
+- georgette  (Light, flowing, versatile)
+- velvet     (Luxury, winter, rich)
+- net        (Delicate, light, ethereal)
+- brocade    (Heavy work, traditional)
+- cotton     (Casual, comfortable)
+
+COLORS:
+- red        (Red, scarlet, cherry)
+- maroon     (Maroon, wine, burgundy, purple)
+- gold       (Gold, champagne, beige, silver)
+- blue       (Blue, navy, teal, turquoise)
+- green      (Green, emerald, mint)
+- pink       (Pink, rose, blush, peach)
+- cream      (Cream, white, ivory, pastel)
+- yellow     (Yellow, mustard)
+- orange     (Orange, rust)
+
+## SUMMARY COUNT
+================
+Designer Blouses: 4 images ✓
+Indo-Western: 12 images needed
+Wedding Gowns: 10 images needed (1 done)
+Party Wear: 11 images needed (2 done)
+Festive: 7 images needed
+Casual: 5 images needed
+
+TOTAL: 49 images (7 already added, 42 more needed)
+
+## PRIORITY ORDER
+================
+1. Wedding Gowns (most important - 8 more needed)
+2. Party Wear (popular category - 9 more needed)
+3. Indo-Western (signature - 12 needed)
+4. Festive (7 needed)
+5. Casual (5 needed)
+
+SAVE ALL IMAGES AS JPG FORMAT!

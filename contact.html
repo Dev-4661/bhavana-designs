@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Bhavana Designs - Book Free Consultation, Custom Design Services in Mumbai">
+    <title>Contact Us - Book Free Consultation | Bhavana Designs</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .contact-section {
+            padding: 4rem 0;
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 4rem;
+            margin-top: 3rem;
+        }
+        
+        .contact-info-box {
+            background: rgba(42, 42, 42, 0.7);
+            padding: 3rem 2rem;
+            border-radius: 12px;
+            border: 1px solid rgba(183, 110, 121, 0.2);
+        }
+        
+        .contact-info-item {
+            margin-bottom: 2rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid rgba(183, 110, 121, 0.1);
+        }
+        
+        .contact-info-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .contact-info-item i {
+            font-size: 1.5rem;
+            color: var(--accent-rose-gold);
+            margin-bottom: 1rem;
+            display: block;
+        }
+        
+        .contact-info-item h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.75rem;
+            color: var(--cream);
+        }
+        
+        .contact-info-item p,
+        .contact-info-item a {
+            color: var(--light-gray);
+            line-height: 1.6;
+        }
+        
+        .contact-info-item a {
+            display: inline-block;
+            margin-top: 0.5rem;
+        }
+        
+        .contact-info-item a:hover {
+            color: var(--accent-rose-gold);
+        }
+        
+        .contact-form-box {
+            background: rgba(42, 42, 42, 0.7);
+            padding: 3rem;
+            border-radius: 12px;
+            border: 1px solid rgba(183, 110, 121, 0.2);
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--cream);
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem 1.25rem;
+            background: rgba(26, 26, 26, 0.6);
+            border: 1px solid rgba(183, 110, 121, 0.3);
+            border-radius: 8px;
+            color: var(--cream);
+            font-size: 1rem;
+            font-family: var(--font-body);
+            transition: var(--transition-normal);
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--accent-rose-gold);
+            box-shadow: 0 0 0 3px rgba(183, 110, 121, 0.1);
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+        
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+        
+        .map-container {
+            margin-top: 4rem;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid rgba(183, 110, 121, 0.2);
+        }
+        
+        .map-container iframe {
+            width: 100%;
+            height: 450px;
+            border: none;
+        }
+        
+        .service-areas {
+            margin-top: 4rem;
+            padding: 3rem;
+            background: rgba(42, 42, 42, 0.5);
+            border-radius: 12px;
+            border: 1px solid rgba(183, 110, 121, 0.2);
+        }
+        
+        .areas-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        .area-tag {
+            padding: 1rem;
+            background: rgba(183, 110, 121, 0.1);
+            border: 1px solid var(--accent-rose-gold);
+            border-radius: 8px;
+            text-align: center;
+            color: var(--light-gray);
+            font-size: 0.95rem;
+        }
+        
+        @media (max-width: 968px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+                        <a href="index.html">
+                            <span class="logo-icon">B</span>
+                            <div class="logo-text">
+                                <h1>Bhavana Designs</h1>
+                                <span class="tagline">FASHION BRAND</span>
+                            </div>
+                        </a>
+                    </div>
+                    
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="index.html">HOME</a></li>
+                        <li><a href="ladies-collection.html">COLLECTIONS</a></li>
+                        <li><a href="services.html">SERVICES</a></li>
+                        <li><a href="gallery.html">GALLERY</a></li>
+                        <li><a href="about.html">ABOUT US</a></li>
+                        <li><a href="contact.html" class="active">CONTACT</a></li>
+                    </ul>
+
+                    <div class="nav-right">
+                        <a href="tel:+919699915796" class="btn-call">
+                            <i class="fas fa-phone-alt"></i> Call Now
+                        </a>
+                        <button class="menu-toggle" id="menuToggle">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Let's Create Something Beautiful Together</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <span>/</span> <span>Contact</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-subtitle">Get In Touch</span>
+                <h2 class="section-title">Book Your Free Consultation</h2>
+                <div class="title-underline"></div>
+                <p class="section-description">We'd love to hear from you! Fill out the form below or reach out to us directly.</p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Contact Information -->
+                <div class="contact-info-box">
+                    <div class="contact-info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Visit Our Studio</h3>
+                        <p>Mumbai, Maharashtra<br>India</p>
+                        <p style="font-size: 0.9rem; color: var(--medium-gray); margin-top: 0.5rem;">By appointment only</p>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <h3>Call Us</h3>
+                        <a href="tel:+919699915796">+91-9699915796</a>
+                        <p style="font-size: 0.9rem; color: var(--medium-gray); margin-top: 0.5rem;">Mon - Sat: 10:00 AM - 7:00 PM</p>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email Us</h3>
+                        <a href="mailto:iamdivyesh2003@gmail.com">iamdivyesh2003@gmail.com</a>
+                        <p style="font-size: 0.9rem; color: var(--medium-gray); margin-top: 0.5rem;">We'll respond within 24 hours</p>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <h3>WhatsApp</h3>
+                        <a href="https://wa.me/919699915796" target="_blank">Chat with us on WhatsApp</a>
+                        <p style="font-size: 0.9rem; color: var(--medium-gray); margin-top: 0.5rem;">Instant replies during business hours</p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-box">
+                    <h3 style="margin-bottom: 2rem; color: var(--cream);">Send Us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Service Interest *</label>
+                            <select id="service" name="service" required>
+                                <option value="">Select a service</option>
+                                <option value="ladies-collection">Ladies Collection</option>
+                                <option value="designer-blouses">Designer Blouses</option>
+                                <option value="wedding-gowns">Wedding Gowns</option>
+                                <option value="bridal-trousseau">Bridal Trousseau</option>
+                                <option value="indo-western">Indo-Western Wear</option>
+                                <option value="party-wear">Party Wear</option>
+                                <option value="custom-design">Custom Design</option>
+                                <option value="consultation">Free Consultation</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Service Areas -->
+            <div class="service-areas">
+                <div class="section-header center">
+                    <h3 class="section-title" style="font-size: 2rem;">Free Home Delivery in Mumbai & Suburbs</h3>
+                    <p style="color: var(--medium-gray); margin-top: 1rem;">We serve customers across Mumbai with free home delivery</p>
+                </div>
+                <div class="areas-grid">
+                    <div class="area-tag"><i class="fas fa-map-pin"></i> Andheri</div>
+                    <div class="area-tag"><i class="fas fa-map-pin"></i> Bandra</div>
+                    <div class="area-tag"><i class="fas fa-map-pin"></i> Borivali</div>
+                    <div class="area-tag"><i class="fas fa-map-pin"></i> Thane</div>
+                    <div class="area-tag"><i class="fas fa-map-pin"></i> Navi Mumbai</div>
+                    <div class="area-tag"><i class="fas fa-map-pin"></i> Palghar</div>
+                    <div class="area-tag"><i class="fas fa-map-pin"></i> Goregaon</div>
+                    <div class="area-tag"><i class="fas fa-map-pin"></i> Malad</div>
+                    <div class="area-tag"><i class="fas fa-map-pin"></i> Kandivali</div>
+                    <div class="area-tag"><i class="fas fa-map-pin"></i> Dahisar</div>
+                    <div class="area-tag"><i class="fas fa-map-pin"></i> Mira Road</div>
+                    <div class="area-tag"><i class="fas fa-map-pin"></i> Virar</div>
+                </div>
+            </div>
+
+            <!-- Map -->
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241317.14571454224!2d72.71637408985256!3d19.082502005985478!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c6306644edc1%3A0x5da4ed8f8d648c69!2sMumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon">B</span>
+                        <div class="logo-text">
+                            <h3>Bhavana Designs</h3>
+                            <span>FASHION BRAND</span>
+                        </div>
+                    </div>
+                    <p>Creating timeless elegance with custom Indo-Western wear, Designer Blouses, and Wedding Gowns.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="ladies-collection.html">Collections</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html#custom-design">Custom Design</a></li>
+                        <li><a href="services.html#bridal">Bridal Trousseau</a></li>
+                        <li><a href="services.html#blouse">Blouse Customization</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Mumbai, Maharashtra<br>India</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <a href="tel:+919699915796">+91-9699915796</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:iamdivyesh2003@gmail.com">iamdivyesh2003@gmail.com</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>Mon - Sat: 10:00 AM - 7:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Bhavana Designs. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="policies.html">Privacy Policy</a>
+                    <span>•</span>
+                    <a href="policies.html#terms">Terms & Conditions</a>
+                    <span>•</span>
+                    <a href="policies.html#return">Return Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/919699915796" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+    <script src="js/filter.js"></script>
+</body>
+</html>

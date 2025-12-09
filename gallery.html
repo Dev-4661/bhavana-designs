@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gallery - View our stunning collection of Indo-Western wear, Designer Blouses & Wedding Gowns | Bhavana Designs">
+    <title>Gallery - Our Fashion Portfolio | Bhavana Designs</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .gallery-filter {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 3rem 0;
+        }
+        
+        .filter-btn {
+            padding: 0.75rem 2rem;
+            background: rgba(42, 42, 42, 0.7);
+            border: 1px solid rgba(183, 110, 121, 0.3);
+            color: var(--cream);
+            border-radius: 50px;
+            cursor: pointer;
+            transition: var(--transition-normal);
+            font-size: 0.95rem;
+            font-weight: 600;
+        }
+        
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: linear-gradient(135deg, var(--accent-rose-gold), var(--maroon));
+            border-color: var(--accent-rose-gold);
+            color: var(--white);
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .gallery-item {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: var(--transition-normal);
+            border: 1px solid rgba(183, 110, 121, 0.1);
+        }
+        
+        .gallery-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+            transition: var(--transition-slow);
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(26, 26, 26, 0.95), transparent);
+            padding: 2rem 1.5rem;
+            transform: translateY(100%);
+            transition: var(--transition-normal);
+        }
+        
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+        
+        .gallery-title {
+            font-size: 1.25rem;
+            color: var(--cream);
+            margin-bottom: 0.5rem;
+        }
+        
+        .gallery-category {
+            font-size: 0.875rem;
+            color: var(--accent-rose-gold);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        @media (max-width: 768px) {
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+                        <a href="index.html">
+                            <span class="logo-icon">B</span>
+                            <div class="logo-text">
+                                <h1>Bhavana Designs</h1>
+                                <span class="tagline">FASHION BRAND</span>
+                            </div>
+                        </a>
+                    </div>
+                    
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="index.html">HOME</a></li>
+                        <li><a href="ladies-collection.html">COLLECTIONS</a></li>
+                        <li><a href="services.html">SERVICES</a></li>
+                        <li><a href="gallery.html" class="active">GALLERY</a></li>
+                        <li><a href="about.html">ABOUT US</a></li>
+                        <li><a href="contact.html">CONTACT</a></li>
+                    </ul>
+
+                    <div class="nav-right">
+                        <a href="tel:+919699915796" class="btn-call">
+                            <i class="fas fa-phone-alt"></i> Call Now
+                        </a>
+                        <button class="menu-toggle" id="menuToggle">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <h1>Our Gallery</h1>
+            <p>Explore Our Stunning Fashion Portfolio</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <span>/</span> <span>Gallery</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="collection-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-subtitle">Our Work</span>
+                <h2 class="section-title">Fashion Lookbook</h2>
+                <div class="title-underline"></div>
+                <p class="section-description">Browse through our collection of beautifully crafted designs</p>
+            </div>
+
+            <!-- Gallery Filter -->
+            <div class="gallery-filter">
+                <button class="filter-btn active" data-filter="all">All Designs</button>
+                <button class="filter-btn" data-filter="wedding">Wedding Gowns</button>
+                <button class="filter-btn" data-filter="blouses">Designer Blouses</button>
+                <button class="filter-btn" data-filter="indo-western">Indo-Western</button>
+                <button class="filter-btn" data-filter="party">Party Wear</button>
+                <button class="filter-btn" data-filter="bridal">Bridal Wear</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid">
+                <!-- Wedding Gowns -->
+                <div class="gallery-item" data-category="wedding bridal">
+                    <img src="https://images.unsplash.com/photo-1519657337289-077653f724ed?w=700&q=80" alt="Wedding Gown">
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-title">Classic White Wedding Gown</h3>
+                        <p class="gallery-category">Wedding Collection</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="wedding bridal">
+                    <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=700&q=80" alt="Princess Ball Gown">
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-title">Princess Ball Gown</h3>
+                        <p class="gallery-category">Bridal Collection</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="wedding">
+                    <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=700&q=80" alt="Maroon Bridal Gown">
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-title">Maroon Velvet Bridal Gown</h3>
+                        <p class="gallery-category">Wedding Gowns</p>
+                    </div>
+                </div>
+
+                <!-- Indo-Western -->
+                <div class="gallery-item" data-category="indo-western">
+                    <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=700&q=80" alt="Indo-Western Fusion">
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-title">Maroon Indo-Western Gown</h3>
+                        <p class="gallery-category">Indo-Western</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="indo-western">
+                    <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=700&q=80" alt="Golden Fusion Wear">
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-title">Golden Silk Fusion Wear</h3>
+                        <p class="gallery-category">Indo-Western</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="indo-western party">
+                    <img src="https://images.unsplash.com/photo-1617019114583-affb34d1b3cd?w=700&q=80" alt="Cape Style Gown">
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-title">Elegant Cape Gown</h3>
+                        <p class="gallery-category">Party Wear</p>
+                    </div>
+                </div>
+
+                <!-- Designer Blouses -->
+                <div class="gallery-item" data-category="blouses">
+                    <img src="images/blouses/red-bridal-blouse.jpg" 
+                         onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1610652492500-ded49c4a6a59?w=700&q=80';" 
+                         alt="Designer Blouse">
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-title">Red Bridal Blouse</h3>
+                        <p class="gallery-category">Designer Blouses</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="blouses">
+                    <img src="images/blouses/backless-gold-blouse.jpg" 
+                         onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1583744999782-530568caa1f8?w=700&q=80';" 
+                         alt="Gold Blouse">
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-title">Backless Gold Blouse</h3>
+                        <p class="gallery-category">Designer Blouses</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="blouses">
+                    <img src="images/blouses/green-velvet-blouse.jpg" 
+                         onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1610652488656-028cbe445952?w=700&q=80';" 
+                         alt="Velvet Blouse">
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-title">Green Velvet Embroidered Blouse</h3>
+                        <p class="gallery-category">Designer Blouses</p>
+                    </div>
+                </div>
+
+                <!-- Party Wear -->
+                <div class="gallery-item" data-category="party">
+                    <img src="https://images.unsplash.com/photo-1600939770238-8ef985c3582d?w=700&q=80" alt="Party Gown">
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-title">Royal Blue Party Gown</h3>
+                        <p class="gallery-category">Party Wear</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="party">
+                    <img src="https://images.unsplash.com/photo-1622122201714-77da0ca8e5d2?w=700&q=80" alt="Cocktail Dress">
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-title">Red Cocktail Dress</h3>
+                        <p class="gallery-category">Party Collection</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="party">
+                    <img src="https://images.unsplash.com/photo-1596783074918-c84cb06531ca?w=700&q=80" alt="Evening Dress">
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-title">Emerald Evening Dress</h3>
+                        <p class="gallery-category">Party Wear</p>
+                    </div>
+                </div>
+
+                <!-- Bridal Collection -->
+                <div class="gallery-item" data-category="bridal wedding">
+                    <img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=700&q=80" alt="Engagement Gown">
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-title">Pink Engagement Gown</h3>
+                        <p class="gallery-category">Bridal Collection</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="indo-western">
+                    <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=700&q=80" alt="Palazzo Set">
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-title">Designer Palazzo Set</h3>
+                        <p class="gallery-category">Indo-Western</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="blouses">
+                    <img src="images/blouses/cream-net-blouse.jpg" 
+                         onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1591361796458-1e7797b5bd35?w=700&q=80';" 
+                         alt="Net Blouse">
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-title">Pearl Work Net Blouse</h3>
+                        <p class="gallery-category">Designer Blouses</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Love What You See?</h2>
+                <p>Book a consultation to create your custom design</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary btn-lg">Book Consultation</a>
+                    <a href="ladies-collection.html" class="btn btn-secondary btn-lg">Browse Collections</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon">B</span>
+                        <div class="logo-text">
+                            <h3>Bhavana Designs</h3>
+                            <span>FASHION BRAND</span>
+                        </div>
+                    </div>
+                    <p>Creating timeless elegance with custom Indo-Western wear, Designer Blouses, and Wedding Gowns.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="ladies-collection.html">Collections</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html#custom-design">Custom Design</a></li>
+                        <li><a href="services.html#bridal">Bridal Trousseau</a></li>
+                        <li><a href="services.html#blouse">Blouse Customization</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Mumbai, Maharashtra<br>India</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <a href="tel:+919699915796">+91-9699915796</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:iamdivyesh2003@gmail.com">iamdivyesh2003@gmail.com</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>Mon - Sat: 10:00 AM - 7:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Bhavana Designs. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="policies.html">Privacy Policy</a>
+                    <span>•</span>
+                    <a href="policies.html#terms">Terms & Conditions</a>
+                    <span>•</span>
+                    <a href="policies.html#return">Return Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/919699915796" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Gallery filter functionality
+        document.addEventListener('DOMContentLoaded', () => {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Remove active class from all buttons
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    // Add active class to clicked button
+                    btn.classList.add('active');
+
+                    const filter = btn.getAttribute('data-filter');
+
+                    galleryItems.forEach(item => {
+                        if (filter === 'all' || item.getAttribute('data-category').includes(filter)) {
+                            item.style.display = 'block';
+                            item.style.animation = 'fadeInUp 0.5s ease';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

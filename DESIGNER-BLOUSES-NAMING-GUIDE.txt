@@ -1,0 +1,183 @@
+# DESIGNER BLOUSES - COMPLETE IMAGE NAMING GUIDE
+================================================
+
+Save all images in: c:\Users\DIVYESH\OneDrive\Desktop\Bhavana Designs\images\blouses
+
+## ALREADY ADDED (4 images) ✓
+1. red-bridal-blouse.jpg
+2. backless-gold-blouse.jpg
+3. green-velvet-blouse.jpg
+4. cream-net-blouse.jpg
+
+## BRIDAL & WEDDING BLOUSES (Add 12 more)
+Save in: images/blouses/
+
+### Wedding Occasion - Silk Fabric
+5. maroon-bridal-silk-blouse.jpg         (Occasion: wedding, Fabric: silk, Color: maroon)
+6. gold-wedding-silk-blouse.jpg          (Occasion: wedding, Fabric: silk, Color: gold)
+7. pink-bridal-silk-blouse.jpg           (Occasion: wedding, Fabric: silk, Color: pink)
+8. blue-bridal-silk-blouse.jpg           (Occasion: wedding, Fabric: silk, Color: blue)
+
+### Wedding Occasion - Velvet Fabric
+9. red-velvet-wedding-blouse.jpg         (Occasion: wedding, Fabric: velvet, Color: red)
+10. green-velvet-wedding-blouse.jpg      (Occasion: wedding, Fabric: velvet, Color: green) ✓ (already added)
+11. maroon-velvet-bridal-blouse.jpg      (Occasion: wedding, Fabric: velvet, Color: maroon)
+12. navy-velvet-wedding-blouse.jpg       (Occasion: wedding, Fabric: velvet, Color: blue)
+
+### Wedding Occasion - Brocade Fabric
+13. gold-brocade-bridal-blouse.jpg       (Occasion: wedding, Fabric: brocade, Color: gold)
+14. maroon-brocade-wedding-blouse.jpg    (Occasion: wedding, Fabric: brocade, Color: maroon)
+15. pink-brocade-bridal-blouse.jpg       (Occasion: wedding, Fabric: brocade, Color: pink)
+16. cream-brocade-wedding-blouse.jpg     (Occasion: wedding, Fabric: brocade, Color: cream)
+
+## PARTY WEAR BLOUSES (Add 10 more)
+Save in: images/blouses/
+
+### Party Occasion - Silk Fabric
+17. gold-party-silk-blouse.jpg           (Occasion: party, Fabric: silk, Color: gold) ✓ (backless-gold-blouse.jpg)
+18. black-sequin-party-blouse.jpg        (Occasion: party, Fabric: silk, Color: gold)
+19. silver-party-silk-blouse.jpg         (Occasion: party, Fabric: silk, Color: cream)
+20. pink-party-silk-blouse.jpg           (Occasion: party, Fabric: silk, Color: pink)
+
+### Party Occasion - Georgette Fabric
+21. red-georgette-party-blouse.jpg       (Occasion: party, Fabric: georgette, Color: red)
+22. blue-georgette-cocktail-blouse.jpg   (Occasion: party, Fabric: georgette, Color: blue)
+23. green-georgette-party-blouse.jpg     (Occasion: party, Fabric: georgette, Color: green)
+
+### Party Occasion - Net Fabric
+24. cream-net-party-blouse.jpg           (Occasion: party, Fabric: net, Color: cream) ✓ (already added)
+25. gold-net-evening-blouse.jpg          (Occasion: party, Fabric: net, Color: gold)
+26. pink-net-cocktail-blouse.jpg         (Occasion: party, Fabric: net, Color: pink)
+
+## FESTIVE OCCASION BLOUSES (Add 8 more)
+Save in: images/blouses/
+
+### Festive - Silk Fabric
+27. red-festive-silk-blouse.jpg          (Occasion: festive, Fabric: silk, Color: red)
+28. maroon-festive-silk-blouse.jpg       (Occasion: festive, Fabric: silk, Color: maroon)
+29. gold-festive-silk-blouse.jpg         (Occasion: festive, Fabric: silk, Color: gold)
+30. green-festive-silk-blouse.jpg        (Occasion: festive, Fabric: silk, Color: green)
+
+### Festive - Georgette Fabric
+31. pink-festive-georgette-blouse.jpg    (Occasion: festive, Fabric: georgette, Color: pink)
+32. blue-festive-georgette-blouse.jpg    (Occasion: festive, Fabric: georgette, Color: blue)
+33. orange-festive-georgette-blouse.jpg  (Occasion: festive, Fabric: georgette, Color: maroon)
+
+### Festive - Velvet Fabric
+34. maroon-festive-velvet-blouse.jpg     (Occasion: festive, Fabric: velvet, Color: maroon)
+
+## CASUAL OCCASION BLOUSES (Add 6 more)
+Save in: images/blouses/
+
+### Casual - Cotton Silk
+35. white-casual-cotton-blouse.jpg       (Occasion: casual, Fabric: georgette, Color: cream)
+36. pink-casual-cotton-blouse.jpg        (Occasion: casual, Fabric: georgette, Color: pink)
+37. blue-casual-cotton-blouse.jpg        (Occasion: casual, Fabric: georgette, Color: blue)
+
+### Casual - Georgette
+38. cream-casual-georgette-blouse.jpg    (Occasion: casual, Fabric: georgette, Color: cream)
+39. peach-casual-georgette-blouse.jpg    (Occasion: casual, Fabric: georgette, Color: pink)
+40. mint-casual-georgette-blouse.jpg     (Occasion: casual, Fabric: georgette, Color: green)
+
+## NECK DESIGN SPECIALTIES (Add 8 more premium designs)
+Save in: images/blouses/
+
+41. sweetheart-neck-bridal-blouse.jpg    (Occasion: wedding, Fabric: silk, Color: red)
+42. halter-neck-party-blouse.jpg         (Occasion: party, Fabric: silk, Color: gold)
+43. boat-neck-wedding-blouse.jpg         (Occasion: wedding, Fabric: silk, Color: pink)
+44. v-neck-cocktail-blouse.jpg           (Occasion: party, Fabric: georgette, Color: maroon)
+45. square-neck-bridal-blouse.jpg        (Occasion: wedding, Fabric: brocade, Color: gold)
+46. keyhole-back-party-blouse.jpg        (Occasion: party, Fabric: silk, Color: blue)
+47. deep-back-wedding-blouse.jpg         (Occasion: wedding, Fabric: velvet, Color: maroon)
+48. off-shoulder-party-blouse.jpg        (Occasion: party, Fabric: georgette, Color: pink)
+
+## EMBROIDERY WORK SPECIALTIES (Add 6 more)
+Save in: images/blouses/
+
+49. heavy-zari-bridal-blouse.jpg         (Occasion: wedding, Fabric: silk, Color: gold)
+50. stone-work-party-blouse.jpg          (Occasion: party, Fabric: silk, Color: maroon)
+51. sequin-work-cocktail-blouse.jpg      (Occasion: party, Fabric: georgette, Color: blue)
+52. mirror-work-festive-blouse.jpg       (Occasion: festive, Fabric: silk, Color: pink)
+53. pearl-work-bridal-blouse.jpg         (Occasion: wedding, Fabric: silk, Color: cream)
+54. thread-embroidery-party-blouse.jpg   (Occasion: party, Fabric: silk, Color: green)
+
+## SLEEVE STYLE SPECIALTIES (Add 6 more)
+Save in: images/blouses/
+
+55. puff-sleeve-bridal-blouse.jpg        (Occasion: wedding, Fabric: silk, Color: pink)
+56. bell-sleeve-party-blouse.jpg         (Occasion: party, Fabric: georgette, Color: maroon)
+57. cape-sleeve-wedding-blouse.jpg       (Occasion: wedding, Fabric: silk, Color: gold)
+58. ruffle-sleeve-cocktail-blouse.jpg    (Occasion: party, Fabric: georgette, Color: blue)
+59. full-sleeve-festive-blouse.jpg       (Occasion: festive, Fabric: velvet, Color: maroon)
+60. sleeveless-party-blouse.jpg          (Occasion: party, Fabric: silk, Color: red)
+
+## SUMMARY COUNT
+================
+Currently Added: 4 blouses ✓
+Bridal & Wedding: 12 more needed
+Party Wear: 10 more needed
+Festive: 8 more needed
+Casual: 6 more needed
+Neck Design Specialties: 8 needed
+Embroidery Specialties: 6 needed
+Sleeve Style Specialties: 6 needed
+
+TOTAL BLOUSE COLLECTION: 60 images (4 done, 56 more needed)
+
+## PRIORITY ORDER FOR ADDING
+============================
+1. WEDDING/BRIDAL BLOUSES (16 total) - Your signature!
+   - Focus on silk, velvet, brocade fabrics
+   - Red, Maroon, Gold, Pink colors
+   
+2. PARTY WEAR BLOUSES (10 total) - High demand
+   - Backless, sequin, stone work
+   - Gold, Black, Silver, Blue colors
+
+3. NECK DESIGN SPECIALTIES (8 total) - Showcase craftsmanship
+   - Different neck styles
+   - Premium work
+
+4. EMBROIDERY SPECIALTIES (6 total) - Show your skills
+   - Heavy zari, stone, sequin work
+   
+5. FESTIVE BLOUSES (8 total)
+   - Traditional colors
+   - Rich fabrics
+
+6. SLEEVE STYLES (6 total) - Unique designs
+   - Various sleeve options
+
+7. CASUAL BLOUSES (6 total) - Budget friendly
+   - Cotton, georgette
+   - Light colors
+
+## FILTER MAPPING FOR BLOUSES
+==============================
+
+OCCASIONS:
+- wedding    (Bridal, Engagement, Reception)
+- party      (Cocktail, Evening, Sangeet)
+- festive    (Diwali, Festivals, Pujas)
+- casual     (Daily wear, Simple occasions)
+
+FABRICS:
+- silk       (Premium bridal, rich finish)
+- velvet     (Luxury, winter weddings)
+- brocade    (Heavy traditional work)
+- georgette  (Light, versatile, party)
+- net        (Delicate, elegant)
+- cotton     (Casual, comfortable)
+
+COLORS:
+- red        (Traditional bridal)
+- maroon     (Burgundy, wine, deep colors)
+- gold       (Golden, champagne, beige)
+- pink       (Rose, blush, peach)
+- blue       (Navy, royal blue, turquoise)
+- green      (Emerald, mint, teal)
+- cream      (White, ivory, off-white)
+
+SAVE ALL IMAGES AS JPG FORMAT!
+
+This will make Designer Blouses your SIGNATURE collection with 60+ unique designs!

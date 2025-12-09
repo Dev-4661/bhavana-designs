@@ -1,0 +1,16 @@
+GOWN IMAGES - SAVE YOUR IMAGES WITH THESE EXACT NAMES:
+=========================================================
+
+Please save your gown images in this folder with the following names:
+
+1. red-sequin-gown.jpg           - Red sequined party/evening gown with cape sleeves
+2. wedding-gown-1.jpg            - Wedding gown samples
+3. party-gown-1.jpg              - Party wear gown samples
+
+IMPORTANT:
+- Save images as JPG format
+- Use exact filenames as listed above
+- Recommended image size: 800x800 pixels or larger
+- After saving images, the website will automatically display them
+
+The website code has been updated to use these local images.
